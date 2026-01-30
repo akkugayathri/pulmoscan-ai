@@ -1,0 +1,7 @@
+{
+  "name": "PulmoScan AI",
+  "description": "An AI-powered pulmonary disease detection system that analyzes CT scan and X-ray images for rapid diagnosis of lung conditions like pneumonia, TB, and cancer.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
